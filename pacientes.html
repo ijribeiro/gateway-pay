@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ConsultaFácil | Pacientes</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand__logo">CF</div>
+      <div>
+        <h1>ConsultaFácil</h1>
+        <p>Resumo por paciente</p>
+      </div>
+    </div>
+    <div class="topbar__actions">
+      <nav class="nav">
+        <a href="index.html">Histórico</a>
+        <a href="cadastro.html">Cadastro</a>
+        <a class="active" href="pacientes.html">Pacientes</a>
+      </nav>
+      <button id="toggleTheme" aria-label="Alternar tema">🌙</button>
+    </div>
+  </header>
+
+  <main class="layout layout--single">
+    <section class="panel">
+      <h2>Pacientes Cadastrados</h2>
+      <p class="muted">Visão consolidada do histórico por paciente.</p>
+      <ul id="patientsList" class="patients"></ul>
+    </section>
+  </main>
+
+  <script src="assets/storage.js"></script>
+  <script src="assets/pacientes.js"></script>
+</body>
+</html>

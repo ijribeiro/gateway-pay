@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ConsultaFácil | Histórico</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand__logo">CF</div>
+      <div>
+        <h1>ConsultaFácil</h1>
+        <p>Painel do paciente</p>
+      </div>
+    </div>
+    <div class="topbar__actions">
+      <nav class="nav">
+        <a class="active" href="index.html">Histórico</a>
+        <a href="cadastro.html">Cadastro</a>
+        <a href="pacientes.html">Pacientes</a>
+      </nav>
+      <button id="toggleTheme" aria-label="Alternar tema">🌙</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel patient-panel">
+      <h2>Área do Paciente</h2>
+      <p class="muted">Visualize próximas consultas, prescrições e histórico completo.</p>
+      <div class="patient-card">
+        <img src="https://ui-avatars.com/api/?name=Ana+Silva&background=2a4b7c&color=fff" alt="Foto da paciente">
+        <div>
+          <h3>Paciente(s) ativos</h3>
+          <p>Gerencie e consulte os registros cadastrados.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel history-panel">
+      <div class="history-header">
+        <h2>Histórico de Consultas</h2>
+        <input id="searchInput" type="search" placeholder="Buscar por paciente, especialidade, médico ou status" aria-label="Buscar histórico" />
+      </div>
+
+      <ul id="historyList" class="timeline"></ul>
+    </section>
+  </main>
+
+  <template id="entryTemplate">
+    <li class="timeline__item">
+      <div class="timeline__date"></div>
+      <div class="timeline__content">
+        <div class="timeline__row">
+          <h3 class="timeline__specialty"></h3>
+          <span class="timeline__status"></span>
+        </div>
+        <p class="timeline__doctor"></p>
+        <p class="timeline__notes"></p>
+      </div>
+    </li>
+  </template>
+
+  <script src="assets/storage.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

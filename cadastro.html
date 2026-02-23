@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ConsultaFácil | Cadastro de Consulta</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand__logo">CF</div>
+      <div>
+        <h1>ConsultaFácil</h1>
+        <p>Cadastro dinâmico de consulta</p>
+      </div>
+    </div>
+    <div class="topbar__actions">
+      <nav class="nav">
+        <a href="index.html">Histórico</a>
+        <a class="active" href="cadastro.html">Cadastro</a>
+        <a href="pacientes.html">Pacientes</a>
+      </nav>
+      <button id="toggleTheme" aria-label="Alternar tema">🌙</button>
+    </div>
+  </header>
+
+  <main class="layout layout--single">
+    <section class="panel">
+      <h2>Novo Registro</h2>
+      <p class="muted">Cadastre uma consulta e veja os dados refletirem nas outras páginas.</p>
+
+      <form id="cadastroForm" class="form-grid">
+        <label class="field">
+          <span>Paciente</span>
+          <input type="text" name="patient" required placeholder="Nome do paciente" />
+        </label>
+
+        <label class="field">
+          <span>Data da consulta</span>
+          <input type="date" name="date" required />
+        </label>
+
+        <label class="field">
+          <span>Especialidade</span>
+          <input type="text" name="specialty" required placeholder="Ex: Cardiologia" />
+        </label>
+
+        <label class="field">
+          <span>Médico(a)</span>
+          <input type="text" name="doctor" required placeholder="Nome do profissional" />
+        </label>
+
+        <label class="field">
+          <span>Status</span>
+          <select name="status" required>
+            <option value="agendada">Agendada</option>
+            <option value="realizada">Realizada</option>
+            <option value="cancelada">Cancelada</option>
+          </select>
+        </label>
+
+        <label class="field field--full">
+          <span>Observações</span>
+          <textarea name="notes" rows="3" required placeholder="Resumo clínico ou observações relevantes"></textarea>
+        </label>
+
+        <div class="field field--full">
+          <button class="btn-primary" type="submit">Salvar consulta</button>
+        </div>
+      </form>
+
+      <div id="feedback" class="feedback">Preencha o formulário para cadastrar uma nova consulta.</div>
+    </section>
+  </main>
+
+  <script src="assets/storage.js"></script>
+  <script src="assets/cadastro.js"></script>
+</body>
+</html>
